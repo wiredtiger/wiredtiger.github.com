@@ -12,6 +12,7 @@ var struct_w_t___c_u_r_s_o_r =
     [ "largest_key", "struct_w_t___c_u_r_s_o_r.html#a49f70806bf693462e5644edbbb864c1b", null ],
     [ "modify", "struct_w_t___c_u_r_s_o_r.html#a349b739f9f1d4fc50497682527a4d738", null ],
     [ "next", "struct_w_t___c_u_r_s_o_r.html#a0503f16bd8f3d05aa3552f229b3a8e1b", null ],
+    [ "next_raw_key_value_batch", "struct_w_t___c_u_r_s_o_r.html#a3bfa776c23b80ee0fca0014914d11b41", null ],
     [ "prev", "struct_w_t___c_u_r_s_o_r.html#a43d6664d2f68902aa63f933864242e76", null ],
     [ "reconfigure", "struct_w_t___c_u_r_s_o_r.html#ad6a97a309e2c1ada7ca32a422c46612a", null ],
     [ "remove", "struct_w_t___c_u_r_s_o_r.html#abbba24fe607fee519c4c9c4669cd4455", null ],

@@ -117,6 +117,7 @@ var NAVTREEINDEX0 =
 "arch-disagg-layered-cursor.html":[0,10,11,4],
 "arch-disagg-layered-cursor.html#layered-cursor-implementation":[0,10,11,4,0],
 "arch-disagg-layered-cursor.html#layered-cursor-positioning":[0,10,11,4,0,1],
+"arch-disagg-layered-cursor.html#layered-cursor-prepare":[0,10,11,4,0,2],
 "arch-disagg-layered-cursor.html#layered-cursor-underlying":[0,10,11,4,0,0],
 "arch-disagg-layered.html":[0,10,11,3],
 "arch-disagg-layered.html#layered-api-restrictions":[0,10,11,3,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "arch-rts.html#rts-abort-updates":[0,10,0,6,1],
 "arch-rts.html#rts-example-1":[0,10,0,6,3],
 "arch-rts.html#rts-example-2":[0,10,0,6,4],
-"arch-rts.html#rts-example-3":[0,10,0,6,5],
-"arch-rts.html#rts-for-a-single-table":[0,10,0,6,14]
+"arch-rts.html#rts-example-3":[0,10,0,6,5]
 };

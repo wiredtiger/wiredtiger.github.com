@@ -44,7 +44,8 @@ var arch_toc_disaggregated_storage =
     [ "Layered Cursor", "arch-disagg-layered-cursor.html", [
       [ "Implementation aspects", "arch-disagg-layered-cursor.html#layered-cursor-implementation", [
         [ "Underlying cursors", "arch-disagg-layered-cursor.html#layered-cursor-underlying", null ],
-        [ "Keeping a position", "arch-disagg-layered-cursor.html#layered-cursor-positioning", null ]
+        [ "Keeping a position", "arch-disagg-layered-cursor.html#layered-cursor-positioning", null ],
+        [ "Iteration over prepared updates", "arch-disagg-layered-cursor.html#layered-cursor-prepare", null ]
       ] ]
     ] ],
     [ "Key Provider", "arch-disagg-key-provider.html", [

@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"arch-rts.html#rts-for-a-single-table":[0,10,0,6,14],
 "arch-rts.html#rts-overview":[0,10,0,6,0],
 "arch-rts.html#rts-page-skip":[0,10,0,6,2],
 "arch-schema.html":[0,10,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "custom_collators.html#custom_collators_recovery":[0,4,39,1],
 "custom_data_sources.html":[0,4,40],
 "custom_data_sources.html#custom_data_source_cursor_serialize":[0,4,40,6],
-"custom_data_sources.html#custom_data_source_transactions":[0,4,40,7],
-"custom_data_sources.html#custom_ds_config":[0,4,40,4]
+"custom_data_sources.html#custom_data_source_transactions":[0,4,40,7]
 };

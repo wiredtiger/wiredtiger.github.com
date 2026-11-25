@@ -143,6 +143,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0503f16bd8f3d05aa3552f229b3a8e1b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_w_t___c_u_r_s_o_r.html#a0503f16bd8f3d05aa3552f229b3a8e1b">next</a> (<a class="el" href="struct_w_t___c_u_r_s_o_r.html">WT_CURSOR</a> *cursor)</td></tr>
 <tr class="memdesc:a0503f16bd8f3d05aa3552f229b3a8e1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the next record.  <a href="struct_w_t___c_u_r_s_o_r.html#a0503f16bd8f3d05aa3552f229b3a8e1b">More...</a><br /></td></tr>
 <tr class="separator:a0503f16bd8f3d05aa3552f229b3a8e1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bfa776c23b80ee0fca0014914d11b41"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_w_t___c_u_r_s_o_r.html#a3bfa776c23b80ee0fca0014914d11b41">next_raw_key_value_batch</a> (<a class="el" href="struct_w_t___c_u_r_s_o_r.html">WT_CURSOR</a> *cursor, <a class="el" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> *keys, <a class="el" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> *values, size_t count, size_t *returned_countp)</td></tr>
+<tr class="memdesc:a3bfa776c23b80ee0fca0014914d11b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return up to <code>count</code> records.  <a href="struct_w_t___c_u_r_s_o_r.html#a3bfa776c23b80ee0fca0014914d11b41">More...</a><br /></td></tr>
+<tr class="separator:a3bfa776c23b80ee0fca0014914d11b41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a43d6664d2f68902aa63f933864242e76"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_w_t___c_u_r_s_o_r.html#a43d6664d2f68902aa63f933864242e76">prev</a> (<a class="el" href="struct_w_t___c_u_r_s_o_r.html">WT_CURSOR</a> *cursor)</td></tr>
 <tr class="memdesc:a43d6664d2f68902aa63f933864242e76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the previous record.  <a href="struct_w_t___c_u_r_s_o_r.html#a43d6664d2f68902aa63f933864242e76">More...</a><br /></td></tr>
 <tr class="separator:a43d6664d2f68902aa63f933864242e76"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -626,9 +629,11 @@ const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hr
 
 <p>Get the table's largest key, ignoring visibility. </p>
 <p>This method is only supported by file: or table: objects. The cursor ends with no position.</p>
-<div class="fragment"><div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code" href="struct_w_t___c_u_r_s_o_r.html#a49f70806bf693462e5644edbbb864c1b">largest_key</a>;</div>
+<div class="fragment"><div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span> *first;</div>
+<div class="line">        int32_t second;</div>
+<div class="line">        uint16_t third;</div>
 <div class="line">        error_check(cursor-&gt;<a class="code" href="struct_w_t___c_u_r_s_o_r.html#a49f70806bf693462e5644edbbb864c1b">largest_key</a>(cursor));</div>
-<div class="line">        error_check(cursor-&gt;<a class="code" href="struct_w_t___c_u_r_s_o_r.html#af19f6f9d9c7fc248ab38879032620b2f">get_key</a>(cursor, &amp;<a class="code" href="struct_w_t___c_u_r_s_o_r.html#a49f70806bf693462e5644edbbb864c1b">largest_key</a>));</div>
+<div class="line">        error_check(cursor-&gt;<a class="code" href="struct_w_t___c_u_r_s_o_r.html#af19f6f9d9c7fc248ab38879032620b2f">get_key</a>(cursor, &amp;first, &amp;second, &amp;third));</div>
 </div><!-- fragment --> <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cursor</td><td>the cursor handle </td></tr>
@@ -744,6 +749,73 @@ const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hr
 <dl class="section return"><dt>Returns</dt><dd>zero on success and a non-zero error code on failure. See <a class="el" href="error_handling.html">Error handling</a> for details. </dd></dl>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="ex_access_8c-example.html#a11">ex_access.c</a>, <a class="el" href="ex_backup_8c-example.html#a7">ex_backup.c</a>, <a class="el" href="ex_col_store_8c-example.html#a3">ex_col_store.c</a>, <a class="el" href="ex_cursor_8c-example.html#a1">ex_cursor.c</a>, <a class="el" href="ex_encrypt_8c-example.html#a19">ex_encrypt.c</a>, <a class="el" href="ex_file_system_8c-example.html#a52">ex_file_system.c</a>, <a class="el" href="ex_log_8c-example.html#a5">ex_log.c</a>, <a class="el" href="ex_schema_8c-example.html#a10">ex_schema.c</a>, <a class="el" href="ex_stat_8c-example.html#a2">ex_stat.c</a>, and <a class="el" href="ex_thread_8c-example.html#a5">ex_thread.c</a>.</dd>
 </dl>
+
+</div>
+</div>
+<a id="a3bfa776c23b80ee0fca0014914d11b41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bfa776c23b80ee0fca0014914d11b41">&#9670;&nbsp;</a></span>next_raw_key_value_batch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int WT_CURSOR::next_raw_key_value_batch </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_w_t___c_u_r_s_o_r.html">WT_CURSOR</a> *&#160;</td>
+          <td class="paramname"><em>cursor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> *&#160;</td>
+          <td class="paramname"><em>keys</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> *&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t *&#160;</td>
+          <td class="paramname"><em>returned_countp</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Return up to <code>count</code> records. </p>
+<p>One but not both of the <code>keys</code> and <code>values</code> arrays may be NULL if the caller does not need that piece of the record. <code>count</code> must be greater than or equal to 1. On success, the <code>keys</code> and <code>values</code> arrays are each filled with up to <code>count</code> records starting from the cursor position and <code>*returned_countp</code> is set to the number of rows which the cursor was actually advanced, which will always be at least one but may be less than <code>count</code>. On error, including <a class="el" href="group__wt.html#ga3c9e1b494d95cf34404ab7a974af6bf8" title="Item not found.">WT_NOTFOUND</a> for reaching the end of the tree, <code>*returned_countp</code> is undetermined.</p>
+<p>The data pointers in the returned WT_ITEMs remain valid until the next operation on the cursor and applications that need to keep the data across cursor operations must make a copy. Keys and values are always in raw format, and it is the caller's responsibility to decode them.</p>
+<p>The cursor is left positioned at the final row of the batch as if <code>next</code> was called <code>*returned_countp</code> times, or is unpositioned if an error was returned. All normal isolation/snapshot visibility rules and bounds checking apply to batch reads.</p>
+<p>This method is not supported on column-store btrees.</p>
+<div class="fragment"><div class="line">        <a class="code" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> key;</div>
+<div class="line">        <a class="code" href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a> value;</div>
+<div class="line">        <span class="keywordtype">size_t</span> returned_count;</div>
+<div class="line">        error_check(cursor-&gt;<a class="code" href="struct_w_t___c_u_r_s_o_r.html#a3bfa776c23b80ee0fca0014914d11b41">next_raw_key_value_batch</a>(cursor, &amp;key, &amp;value, 1, &amp;returned_count));</div>
+</div><!-- fragment --> <dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir"></td><td class="paramname">cursor</td><td>the cursor handle </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">keys</td><td>array of <code>count</code> WT_ITEMs to fill with raw key bytes, or NULL </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">values</td><td>array of <code>count</code> WT_ITEMs to fill with values, or NULL </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">count</td><td>maximum number of records to return </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">returned_countp</td><td>the number of rows actually populated in the batch. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>zero on success and a non-zero error code on failure. See <a class="el" href="error_handling.html">Error handling</a> for details. </dd></dl>
 
 </div>
 </div>
@@ -1242,6 +1314,7 @@ const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hr
 <div class="ttc" id="astruct_w_t___s_e_s_s_i_o_n_html_a712226eca5ade5bd123026c624468fa2"><div class="ttname"><a href="struct_w_t___s_e_s_s_i_o_n.html#a712226eca5ade5bd123026c624468fa2">WT_SESSION::commit_transaction</a></div><div class="ttdeci">int commit_transaction(WT_SESSION *session, const char *config)</div><div class="ttdoc">Commit the current transaction.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_acd3f345e375e26d223ad5c6f35dc15e8"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#acd3f345e375e26d223ad5c6f35dc15e8">WT_CURSOR::compare</a></div><div class="ttdeci">int compare(WT_CURSOR *cursor, WT_CURSOR *other, int *comparep)</div><div class="ttdoc">Return the ordering relationship between two cursors: both cursors must have the same data source and...</div></div>
 <div class="ttc" id="agroup__wt_html_struct_w_t___m_o_d_i_f_y"><div class="ttname"><a href="group__wt.html#struct_w_t___m_o_d_i_f_y">WT_MODIFY</a></div><div class="ttdoc">A set of modifications for a value, including a pointer to new data and a length, plus a target offse...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:146</div></div>
+<div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_a3bfa776c23b80ee0fca0014914d11b41"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#a3bfa776c23b80ee0fca0014914d11b41">WT_CURSOR::next_raw_key_value_batch</a></div><div class="ttdeci">int next_raw_key_value_batch(WT_CURSOR *cursor, WT_ITEM *keys, WT_ITEM *values, size_t count, size_t *returned_countp)</div><div class="ttdoc">Return up to count records.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_ad6a97a309e2c1ada7ca32a422c46612a"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#ad6a97a309e2c1ada7ca32a422c46612a">WT_CURSOR::reconfigure</a></div><div class="ttdeci">int reconfigure(WT_CURSOR *cursor, const char *config)</div><div class="ttdoc">Reconfigure the cursor.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_a0503f16bd8f3d05aa3552f229b3a8e1b"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#a0503f16bd8f3d05aa3552f229b3a8e1b">WT_CURSOR::next</a></div><div class="ttdeci">int next(WT_CURSOR *cursor)</div><div class="ttdoc">Return the next record.</div></div>
 <div class="ttc" id="agroup__wt_html_struct_w_t___i_t_e_m"><div class="ttname"><a href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a></div><div class="ttdoc">A raw item of data to be managed, including a pointer to the data and a length.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:105</div></div>
@@ -1257,7 +1330,7 @@ const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hr
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_a444cdc0952e7f8d55d23173516c7037f"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#a444cdc0952e7f8d55d23173516c7037f">WT_CURSOR::update</a></div><div class="ttdeci">int update(WT_CURSOR *cursor)</div><div class="ttdoc">Update an existing record and optionally insert a record.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_a74b676b408570e1feb981a37166fc6fa"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#a74b676b408570e1feb981a37166fc6fa">WT_CURSOR::get_raw_key_value</a></div><div class="ttdeci">int get_raw_key_value(WT_CURSOR *cursor, WT_ITEM *key, WT_ITEM *value)</div><div class="ttdoc">Get the raw key and value for the current record.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_ad1088d719df40babc1f57d086691ebdc"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#ad1088d719df40babc1f57d086691ebdc">WT_CURSOR::set_key</a></div><div class="ttdeci">void set_key(WT_CURSOR *cursor,...)</div><div class="ttdoc">Set the key for the next operation.</div></div>
-<div class="ttc" id="agroup__wt_html_ga3c9e1b494d95cf34404ab7a974af6bf8"><div class="ttname"><a href="group__wt.html#ga3c9e1b494d95cf34404ab7a974af6bf8">WT_NOTFOUND</a></div><div class="ttdeci">#define WT_NOTFOUND</div><div class="ttdoc">Item not found.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4341</div></div>
+<div class="ttc" id="agroup__wt_html_ga3c9e1b494d95cf34404ab7a974af6bf8"><div class="ttname"><a href="group__wt.html#ga3c9e1b494d95cf34404ab7a974af6bf8">WT_NOTFOUND</a></div><div class="ttdeci">#define WT_NOTFOUND</div><div class="ttdoc">Item not found.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4376</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_a050e8dfd68303048921e528fa591a00c"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#a050e8dfd68303048921e528fa591a00c">WT_CURSOR::session</a></div><div class="ttdeci">WT_SESSION * session</div><div class="ttdoc">The session handle for this cursor.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:213</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_aac90d9fbcc031570f924db55f8a1cee3"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#aac90d9fbcc031570f924db55f8a1cee3">WT_CURSOR::insert</a></div><div class="ttdeci">int insert(WT_CURSOR *cursor)</div><div class="ttdoc">Insert a record and optionally update an existing record.</div></div>
 <div class="ttc" id="agroup__wt_html_ab51931e55a2bc958cb82155aa9bd413f"><div class="ttname"><a href="group__wt.html#ab51931e55a2bc958cb82155aa9bd413f">WT_MODIFY::offset</a></div><div class="ttdeci">size_t offset</div><div class="ttdoc">The zero-based byte offset in the value where the new data is placed.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:162</div></div>
