@@ -45,10 +45,10 @@ var NAVTREEINDEX =
 "ex_schema_8c-example.html",
 "group__wt.html#ga3795b4e2170d7d00a34890dd18b55e46",
 "group__wt.html#ga76b3dd1a34b058fba573e8f209646b94",
-"group__wt.html#gab286bff3609830a92b4077ab871d515c",
-"group__wt.html#gaf749a43b2c3769500a7e29fc107d7fe1",
-"struct_w_t___d_a_t_a___s_o_u_r_c_e.html#a817b5bc96a33010a1caca4a745a9d16d",
-"tune_page_size_and_comp.html#key_val_max"
+"group__wt.html#gab23bbcd9ab6a3eaac2d39aa29468fcfa",
+"group__wt.html#gaf6f31e98a4b037443612d05c6f1442ab",
+"struct_w_t___d_a_t_a___s_o_u_r_c_e.html#a68491dde82170031c6526fe140ea39eb",
+"tune_page_size_and_comp.html#internal_page_max"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
