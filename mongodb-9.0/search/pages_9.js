@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['key_20provider_2255',['Key Provider',['../arch-disagg-key-provider.html',1,'arch-toc-disaggregated-storage']]],
-  ['key_2fvalue_20pairs_2256',['Key/Value pairs',['../keyvalue.html',1,'schema']]]
+  ['key_20provider_2259',['Key Provider',['../arch-disagg-key-provider.html',1,'arch-toc-disaggregated-storage']]],
+  ['key_2fvalue_20pairs_2260',['Key/Value pairs',['../keyvalue.html',1,'schema']]]
 ];

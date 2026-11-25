@@ -44,14 +44,14 @@ var NAVTREEINDEX =
 "admin.html",
 "arch-session.html#arch_session_closure",
 "custom_collators.html#custom_collators_intro",
-"group__wt.html#ga11fcb1886aab32727c922a4d37b55eb4",
-"group__wt.html#ga3c245ea524c5edfb22f3f11edb5a0375",
-"group__wt.html#ga674a6c63724ad235aa0874cefff63ef4",
-"group__wt.html#ga8d65ca5cfda57a60f8ee09e3b11f823e",
-"group__wt.html#gab9539881eb655fa1144a07b7502a11aa",
-"group__wt.html#gae32920f00f09f83284f0b037444a5cd5",
-"group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8ab27f1980d26869872899d889d8753def",
-"struct_w_t___s_e_s_s_i_o_n.html#aafa7a12a4891a5bfdc98673a5b8f9c69"
+"group__wt.html#ga1191d1049828056513d57eff53c34976",
+"group__wt.html#ga3c02a8ad3e312477f869aeb8b7207b37",
+"group__wt.html#ga66d96067c653cb6536909a6542e21378",
+"group__wt.html#ga8d08caf353b0128f29f1ebfdfcc29c0b",
+"group__wt.html#gab9024ca1687621b4a73d159dac0cefed",
+"group__wt.html#gae2272594538981478b3dde048b524445",
+"group__wt__ext.html#gae93ff9285c3e44f34ffd98ed54ff69c8",
+"struct_w_t___s_e_s_s_i_o_n.html#a96b8a369610c8cbb08b8a7c504fd1008"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

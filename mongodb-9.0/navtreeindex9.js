@@ -1,13 +1,17 @@
 var NAVTREEINDEX9 =
 {
+"group__wt__ext.html#gae93ff9285c3e44f34ffd98ed54ff69c8":[1,1,18],
+"group__wt__ext.html#gaf336409aa954d371159b0e9d78785179":[1,1,13],
+"group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8a3f41d49a49653119001275d7c947842c":[1,1,18,0],
+"group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8a4fe90c9b0fcbad204786b8ca088da035":[1,1,18,1],
 "group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8ab27f1980d26869872899d889d8753def":[1,1,18,3],
 "group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8ad96f702fb4cff2391a0b5601a5c2bb08":[1,1,18,4],
 "group__wt__ext.html#ggae93ff9285c3e44f34ffd98ed54ff69c8aefe46c7fefa38ef06a32a8357791f852":[1,1,18,2],
 "group__wt__ext.html#struct_w_t___e_x_t_e_n_s_i_o_n___s_p_i_n_l_o_c_k":[1,1,6],
 "home.html":[0,6,0],
 "in_memory.html":[0,4,31],
-"index.html":[0],
 "index.html":[],
+"index.html":[0],
 "keyvalue.html":[0,4,3,10],
 "license.html":[0,8],
 "license.html":[6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX9 =
 "struct_w_t___s_e_s_s_i_o_n.html#a6550c9079198955c5071583941c85bbf":[1,0,3,3],
 "struct_w_t___s_e_s_s_i_o_n.html#a712226eca5ade5bd123026c624468fa2":[1,0,3,5],
 "struct_w_t___s_e_s_s_i_o_n.html#a7e26b16b26b5870498752322fad790bf":[1,0,3,1],
-"struct_w_t___s_e_s_s_i_o_n.html#a914a644c3a6418a1ffe29f117a2b1f85":[1,0,3,9],
-"struct_w_t___s_e_s_s_i_o_n.html#a96b8a369610c8cbb08b8a7c504fd1008":[1,0,3,13],
-"struct_w_t___s_e_s_s_i_o_n.html#a96f25dfa6447034aea1f67ab02ab5698":[1,0,3,4],
-"struct_w_t___s_e_s_s_i_o_n.html#aa449082ce4de7ee86a773595c416a69f":[1,0,3,24],
-"struct_w_t___s_e_s_s_i_o_n.html#aa8cbb9ef00da3aa224206dc9a64b5656":[1,0,3,16]
+"struct_w_t___s_e_s_s_i_o_n.html#a914a644c3a6418a1ffe29f117a2b1f85":[1,0,3,9]
 };

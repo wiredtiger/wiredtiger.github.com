@@ -1,12 +1,12 @@
 var searchData=
 [
-  ['schema_2290',['Schema',['../arch-schema.html',1,'arch-toc-data-org'],['../schema.html',1,'programming']]],
-  ['session_2291',['Session',['../arch-session.html',1,'arch-toc-fundamentals']]],
-  ['snapshot_2292',['Snapshot',['../arch-snapshot.html',1,'arch-toc-fundamentals']]],
-  ['security_2293',['Security',['../security.html',1,'admin']]],
-  ['signal_20handling_2294',['Signal handling',['../signals.html',1,'programming']]],
-  ['statistics_2295',['Statistics',['../statistics.html',1,'programming']]],
-  ['statistics_20logging_2296',['Statistics Logging',['../tool-statistics.html',1,'tool-index']]],
-  ['system_20buffer_20cache_2297',['System buffer cache',['../tune_system_buffer_cache.html',1,'programming']]],
-  ['simulating_20workloads_20with_20wtperf_2298',['Simulating workloads with wtperf',['../wtperf.html',1,'programming']]]
+  ['schema_2294',['Schema',['../arch-schema.html',1,'arch-toc-data-org'],['../schema.html',1,'programming']]],
+  ['session_2295',['Session',['../arch-session.html',1,'arch-toc-fundamentals']]],
+  ['snapshot_2296',['Snapshot',['../arch-snapshot.html',1,'arch-toc-fundamentals']]],
+  ['security_2297',['Security',['../security.html',1,'admin']]],
+  ['signal_20handling_2298',['Signal handling',['../signals.html',1,'programming']]],
+  ['statistics_2299',['Statistics',['../statistics.html',1,'programming']]],
+  ['statistics_20logging_2300',['Statistics Logging',['../tool-statistics.html',1,'tool-index']]],
+  ['system_20buffer_20cache_2301',['System buffer cache',['../tune_system_buffer_cache.html',1,'programming']]],
+  ['simulating_20workloads_20with_20wtperf_2302',['Simulating workloads with wtperf',['../wtperf.html',1,'programming']]]
 ];
