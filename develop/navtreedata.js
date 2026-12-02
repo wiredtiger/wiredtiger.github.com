@@ -42,17 +42,17 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "admin.html",
-"arch-rts.html#rts-for-a-single-table",
-"custom_data_sources.html#custom_ds_config",
-"group__wt.html#ga0fd1b4edcd4cc26d7a5d98cea04e7c8f",
-"group__wt.html#ga3583383fc8ba9c297b3df83e216cdd01",
-"group__wt.html#ga5d9371b0feab441fda3d791cb51992c4",
-"group__wt.html#ga821803ac3aeca46e5870dafeaf8a318f",
-"group__wt.html#gaa616a996c755edaa91cae41f3edbfdfb",
-"group__wt.html#gacb800123d59ba49f1a210befc62f377b",
-"group__wt.html#gaf1c9b55ff1771c3c66455b7fd4ed26bb",
-"struct_w_t___c_o_n_f_i_g___i_t_e_m.html#adaabb12100bf0f3c5d9639999f14b518",
-"tool-optrack.html#autotoc_md43"
+"arch-prefetch.html#prefetch_other",
+"config_strings.html#config_json",
+"group__wt.html#ga0d3716b61c72fad9b570502c18cdfd63",
+"group__wt.html#ga31017cdd8a0daa2b69b37944461c06c8",
+"group__wt.html#ga598959aaa00dae306571f96fca6d1c5e",
+"group__wt.html#ga7ec2d8a00490d72845f8ff7084b8e326",
+"group__wt.html#gaa22b6a7dca5df906c5f5c6d9f0c9c605",
+"group__wt.html#gac7eee065becf6a16f52ae7fc5123c79f",
+"group__wt.html#gaec2ac9158ea49640c22cad4de5ca54b4",
+"schema.html#schema_format_types",
+"timestamp_txn_api.html#timestamp_txn_api_configure"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

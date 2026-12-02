@@ -196,7 +196,8 @@ Reads during step-down</h2>
 <h2><a class="anchor" id="disagg-step-down-schema"></a>
 Schema changes during step-down</h2>
 <p>A layered table created after N is set has the follower table shape: only its local ingest table is created. Writes to such a table always go to the ingest table and are never mirrored, so a stable table would stay empty, and the concluding checkpoint must not include the table.</p>
-<p>Without schema epochs, the concluding checkpoint applies every other schema operation queued when it starts, including drops issued after N was set. With schema epochs, the step-down epoch divides schema operations the same way N divides data. See <a class="el" href="disagg_role_management.html#disagg_role_management_schema">Schema operations during step-down</a> for the schema-epoch contract. </p>
+<p>Without schema epochs, the concluding checkpoint applies every other schema operation queued when it starts, including drops issued after N was set. With schema epochs, the step-down epoch divides schema operations the same way N divides data. See <a class="el" href="disagg_role_management.html#disagg_role_management_schema">Schema operations during step-down</a> for the schema-epoch contract.</p>
+<p><a class="el" href="arch-disagg-step-down-concurrency.html">Asynchronous step-down concurrency model</a> </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->

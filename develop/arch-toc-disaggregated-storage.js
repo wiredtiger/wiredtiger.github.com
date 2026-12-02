@@ -1,19 +1,6 @@
 var arch_toc_disaggregated_storage =
 [
-    [ "Disaggregated Storage Roles and Role Changes", "arch-disagg-roles.html", [
-      [ "Leader and follower", "arch-disagg-roles.html#disagg-roles-steady-state", null ],
-      [ "Role changes", "arch-disagg-roles.html#disagg-roles-coordination", null ],
-      [ "Effects across WiredTiger", "arch-disagg-roles.html#disagg-roles-effects", null ],
-      [ "Step-up", "arch-disagg-roles.html#disagg-roles-step-up", null ],
-      [ "Step-down", "arch-disagg-roles.html#disagg-roles-step-down", [
-        [ "Blocking step-down", "arch-disagg-roles.html#disagg-step-down-blocking", null ],
-        [ "Asynchronous step-down", "arch-disagg-roles.html#disagg-step-down-async", null ],
-        [ "Write routing", "arch-disagg-roles.html#disagg-step-down-routing", null ],
-        [ "Why straddling writers are rolled back", "arch-disagg-roles.html#disagg-step-down-transactions", null ],
-        [ "Reads during step-down", "arch-disagg-roles.html#disagg-step-down-reads", null ],
-        [ "Schema changes during step-down", "arch-disagg-roles.html#disagg-step-down-schema", null ]
-      ] ]
-    ] ],
+    [ "Disaggregated Storage Roles and Role Changes", "arch-disagg-roles.html", "arch-disagg-roles" ],
     [ "Page Deltas", "arch-page-delta.html", [
       [ "Goals and high-level model", "arch-page-delta.html#pd_goals", null ],
       [ "Configuration", "arch-page-delta.html#pd_config", null ],
