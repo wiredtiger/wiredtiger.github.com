@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"arch-prefetch.html#prefetch_api_session":[0,10,6,2,2,1],
 "arch-prefetch.html#prefetch_other":[0,10,6,2,3],
 "arch-prefetch.html#prefetch_other_cache_busyness":[0,10,6,2,3,0],
 "arch-prefetch.html#prefetch_other_concurrency":[0,10,6,2,3,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "compression.html#compression_upgrading":[0,4,19,5],
 "compression.html#compression_zlib":[0,4,19,2],
 "compression.html#compression_zstd":[0,4,19,3],
-"config_strings.html":[0,4,1],
-"config_strings.html#config_intro":[0,4,1,0]
+"config_strings.html":[0,4,1]
 };

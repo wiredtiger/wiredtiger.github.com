@@ -1,5 +1,8 @@
 var NAVTREEINDEX10 =
 {
+"schema.html#schema_columns":[0,4,3,5],
+"schema.html#schema_cursor_formats":[0,4,3,4],
+"schema.html#schema_examples":[0,4,3,9],
 "schema.html#schema_format_types":[0,4,3,2],
 "schema.html#schema_index_immutable":[0,4,3,8],
 "schema.html#schema_indices":[0,4,3,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX10 =
 "timestamp_prepare_roundup.html#timestamp_prepare_roundup_replay":[0,4,14,0],
 "timestamp_prepare_roundup.html#timestamp_prepare_roundup_safety":[0,4,14,1],
 "timestamp_txn_api.html":[0,4,12],
-"timestamp_txn_api.html#timestamp_txn_api_begin":[0,4,12,5],
-"timestamp_txn_api.html#timestamp_txn_api_commit":[0,4,12,6],
-"timestamp_txn_api.html#timestamp_txn_api_commit_multi_timestamp":[0,4,12,2],
-"timestamp_txn_api.html#timestamp_txn_api_commit_timestamp":[0,4,12,1]
+"timestamp_txn_api.html#timestamp_txn_api_begin":[0,4,12,5]
 };

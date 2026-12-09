@@ -249,5 +249,5 @@ var NAVTREEINDEX0 =
 "arch-prefetch.html#prefetch_algorithm_process_pages":[0,10,6,2,1,2],
 "arch-prefetch.html#prefetch_api":[0,10,6,2,2],
 "arch-prefetch.html#prefetch_api_connection":[0,10,6,2,2,0],
-"arch-prefetch.html#prefetch_api_session":[0,10,6,2,2,1]
+"arch-prefetch.html#prefetch_api_cursor":[0,10,6,2,2,2]
 };

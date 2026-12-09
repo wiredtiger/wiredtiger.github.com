@@ -153,6 +153,10 @@ Connection-Level Configuration</h2>
 Session-Level Configuration</h2>
 <p><code><a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#adad5965cd4a60f65b5ac01f7ca6d1fc0" title="Open a session.">WT_CONNECTION.open_session</a></code>("prefetch=(enabled=true)")</p>
 <p>The session-level configuration can be used to override the connection-level configuration for specific sessions if desired.</p>
+<h2><a class="anchor" id="prefetch_api_cursor"></a>
+Cursor-Level Configuration</h2>
+<p><code><a class="el" href="struct_w_t___s_e_s_s_i_o_n.html#afb5b4a69c2c5cafe411b2b04fdc1c75d" title="Open a new cursor on a data source or duplicate an existing cursor.">WT_SESSION.open_cursor</a></code>("prefetch=(enabled=true)")</p>
+<p>The cursor-level configuration can be used to override the session-level configuration for a single cursor, which is useful when a session is shared by operations with different pre-fetching needs. If not set, the cursor inherits the session's setting. Pre-fetching applies to cursor next and prev iteration; other cursor operations are unaffected. Enabling pre-fetching on a cursor is an error if pre-fetching is configured as unavailable at the connection level.</p>
 <h1><a class="anchor" id="prefetch_other"></a>
 Interaction With Other Components</h1>
 <h2><a class="anchor" id="prefetch_other_cache_busyness"></a>

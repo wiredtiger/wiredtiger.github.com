@@ -39,7 +39,8 @@ var arch_toc_mem_disk =
       ] ],
       [ "Pre-fetch API", "arch-prefetch.html#prefetch_api", [
         [ "Connection-Level Configuration", "arch-prefetch.html#prefetch_api_connection", null ],
-        [ "Session-Level Configuration", "arch-prefetch.html#prefetch_api_session", null ]
+        [ "Session-Level Configuration", "arch-prefetch.html#prefetch_api_session", null ],
+        [ "Cursor-Level Configuration", "arch-prefetch.html#prefetch_api_cursor", null ]
       ] ],
       [ "Interaction With Other Components", "arch-prefetch.html#prefetch_other", [
         [ "Considering Current Cache Busyness", "arch-prefetch.html#prefetch_other_cache_busyness", null ],

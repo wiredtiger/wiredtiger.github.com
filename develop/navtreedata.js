@@ -42,17 +42,17 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "admin.html",
-"arch-prefetch.html#prefetch_other",
-"config_strings.html#config_json",
-"group__wt.html#ga0d3716b61c72fad9b570502c18cdfd63",
-"group__wt.html#ga31017cdd8a0daa2b69b37944461c06c8",
-"group__wt.html#ga598959aaa00dae306571f96fca6d1c5e",
-"group__wt.html#ga7ec2d8a00490d72845f8ff7084b8e326",
-"group__wt.html#gaa22b6a7dca5df906c5f5c6d9f0c9c605",
-"group__wt.html#gac7eee065becf6a16f52ae7fc5123c79f",
-"group__wt.html#gaec2ac9158ea49640c22cad4de5ca54b4",
-"schema.html#schema_format_types",
-"timestamp_txn_api.html#timestamp_txn_api_configure"
+"arch-prefetch.html#prefetch_api_session",
+"config_strings.html#config_intro",
+"group__wt.html#ga0cfd63e17695a7e2f8476e21ab7b8830",
+"group__wt.html#ga30f5169f72634309211f474dc8a9396c",
+"group__wt.html#ga5982d6a91d02f0ca13481da6dd218efa",
+"group__wt.html#ga7ded7012399b820209aac435d7567f15",
+"group__wt.html#gaa1a8465ace9f6a8c9a990301dcec1a5a",
+"group__wt.html#gac7e6e1f48d2671d00aa875cb1094eec1",
+"group__wt.html#gaebc728bc451becd861ec013f4b713b64",
+"schema.html#schema_columns",
+"timestamp_txn_api.html#timestamp_txn_api_commit"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
