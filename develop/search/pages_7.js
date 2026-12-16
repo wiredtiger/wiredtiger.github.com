@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['history_20store_2423',['History Store',['../arch-hs.html',1,'arch-toc-on-disk']]]
+  ['history_20store_2435',['History Store',['../arch-hs.html',1,'arch-toc-on-disk']]]
 ];

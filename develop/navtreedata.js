@@ -43,16 +43,16 @@ var NAVTREEINDEX =
 [
 "admin.html",
 "arch-prefetch.html#prefetch_api_session",
-"config_strings.html#config_intro",
+"config_strings.html#config_json",
 "group__wt.html#ga0cfd63e17695a7e2f8476e21ab7b8830",
-"group__wt.html#ga30f5169f72634309211f474dc8a9396c",
-"group__wt.html#ga5982d6a91d02f0ca13481da6dd218efa",
-"group__wt.html#ga7ded7012399b820209aac435d7567f15",
-"group__wt.html#gaa1a8465ace9f6a8c9a990301dcec1a5a",
-"group__wt.html#gac7e6e1f48d2671d00aa875cb1094eec1",
-"group__wt.html#gaebc728bc451becd861ec013f4b713b64",
-"schema.html#schema_columns",
-"timestamp_txn_api.html#timestamp_txn_api_commit"
+"group__wt.html#ga30ea99824381b2bbad988ec0d94dc441",
+"group__wt.html#ga595e980cdbabf4c5eef6077111727e22",
+"group__wt.html#ga7d23847c7c45598457e3261366247c0f",
+"group__wt.html#gaa0e2f6a54ff799ab0f250a851547c1c8",
+"group__wt.html#gac6812aa29e782b53d31cb94d6bb39ae2",
+"group__wt.html#gaea6e6db0450e8e530e2a5fdaec089eb4",
+"portability.html#posix",
+"timestamp_model.html#timestamp_transactions"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

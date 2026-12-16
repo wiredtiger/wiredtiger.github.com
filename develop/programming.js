@@ -4,7 +4,6 @@ var programming =
       [ "Connecting to a database", "basic_api.html#basic_connection", null ],
       [ "Creating a table", "basic_api.html#basic_create_table", null ],
       [ "Accessing data with cursors", "basic_api.html#basic_cursors", null ],
-      [ "Access to Internal Data Structures", "basic_api.html#internal_access", null ],
       [ "Closing handles", "basic_api.html#basic_close", null ]
     ] ],
     [ "Configuration Strings", "config_strings.html", [
@@ -145,6 +144,9 @@ var programming =
         [ "Configuring runtime diagnostics", "debugging.html#extra_diagnostics_configuration", null ]
       ] ]
     ] ],
+    [ "Direct access to internal files", "internal_table_access.html", [
+      [ "Access matrix", "internal_table_access.html#internal_table_access_checks", null ]
+    ] ],
     [ "Multithreading", "threads.html", [
       [ "Code samples", "threads.html#threads_example", null ]
     ] ],
@@ -179,6 +181,7 @@ var programming =
           [ "Usual flow", "disagg_role_management.html#disagg_role_management_async_flow", null ],
           [ "Rollbacks during step-down", "disagg_role_management.html#disagg_role_management_rollbacks", null ]
         ] ],
+        [ "Prepared transactions open at step-down", "disagg_role_management.html#disagg_role_management_prepared", null ],
         [ "Schema operations during step-down", "disagg_role_management.html#disagg_role_management_schema", null ]
       ] ]
     ] ],

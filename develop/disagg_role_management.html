@@ -147,12 +147,12 @@ Step-up</h1>
 <p>Step-up is initiated by calling <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> with <code>disaggregated=(role=leader)</code> on a follower. After the call completes, the node can accept leader writes and produce shared checkpoints for the disaggregated database.</p>
 <h2><a class="anchor" id="disagg_role_management_step_up_requirements"></a>
 Requirements</h2>
-<p>Transactions and positioned cursors must not span step-up. The application must finish transactions and reset or close positioned cursors before the step-up reconfiguration.</p>
+<p>Transactions and positioned cursors must not span step-up, except prepared transactions. The application must finish all other transactions and reset or close positioned cursors before the step-up reconfiguration.</p>
 <h2><a class="anchor" id="disagg_role_management_step_up_flow"></a>
 Usual flow</h2>
 <p>The usual flow of step-up is:</p>
 <ol type="1">
-<li>Finish transactions and reset or close positioned cursors.</li>
+<li>Finish transactions, other than prepared transactions, and reset or close positioned cursors.</li>
 <li>Ensure the follower has adopted the concluding checkpoint and has applied the replicated operations needed for it to become the new leader.</li>
 <li>Call <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> with <code>disaggregated=(role=leader)</code>.</li>
 <li>Start new leader operations after reconfiguration completes.</li>
@@ -167,14 +167,14 @@ Blocking step-down</h2>
 <h3><a class="anchor" id="disagg_role_management_blocking_requirements"></a>
 Requirements</h3>
 <ul>
-<li>All write transactions, including prepared transactions, must finish before taking the concluding checkpoint. No writes are allowed from the start of that checkpoint through the step-down reconfiguration.</li>
+<li>All write transactions must finish before taking the concluding checkpoint, except prepared transactions, which may stay open across the step-down as described in <a class="el" href="disagg_role_management.html#disagg_role_management_prepared">Prepared transactions open at step-down</a>. No writes are allowed from the start of that checkpoint through the step-down reconfiguration.</li>
 <li>The stable timestamp must cover every committed change before the concluding checkpoint is taken.</li>
 <li>Cursors used for writes must be reset or closed before the step-down reconfiguration. Committing a transaction does not reset its cursors, and neither does an auto-commit write.</li>
 </ul>
 <h3><a class="anchor" id="disagg_role_management_blocking_flow"></a>
 Usual flow</h3>
 <ol type="1">
-<li>Stop new writes and finish all write transactions.</li>
+<li>Stop new writes and finish all write transactions other than prepared transactions left open across the step-down.</li>
 <li>Advance the stable timestamp to cover their changes and take the concluding checkpoint with <a class="el" href="struct_w_t___s_e_s_s_i_o_n.html#a6550c9079198955c5071583941c85bbf" title="Write a transactionally consistent snapshot of a database or set of individual objects.">WT_SESSION::checkpoint</a>.</li>
 <li>Hand off the concluding checkpoint, reset or close cursors used for writes, and call <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> with <code>disaggregated=(role=follower)</code>, keeping writes stopped through the call.</li>
 <li>Resume follower operations after reconfiguration completes.</li>
@@ -192,9 +192,9 @@ Requirements</h3>
 <li>Operations on layered tables must use explicit snapshot-isolation transactions. Auto-commit, read-committed, and read-uncommitted operations must not occur while N is set.</li>
 <li><a class="el" href="struct_w_t___s_e_s_s_i_o_n.html#a2117021276bad0e6f541e61a5459ec59" title="Reset the snapshot used for database visibility.">WT_SESSION::reset_snapshot</a> must not be called while N is set.</li>
 <li>Truncate operations must finish before N is set and must not occur while it is set.</li>
-<li>A transaction that begins after N is set may prepare while the node is still the leader. A prepared write transaction may commit or roll back while N is set, including after the concluding checkpoint, as long as it finishes before demotion and meets the timestamp requirements. A transaction prepared before N was set may be resolved with a durable or rollback timestamp greater than N only on row-store layered tables.</li>
+<li>A transaction that begins after N is set may prepare while the node is still the leader. A prepared write transaction may commit or roll back while N is set, including after the concluding checkpoint, as long as it meets the timestamp requirements. A transaction prepared before N was set may be resolved with a durable or rollback timestamp greater than N only on row-store layered tables.</li>
 <li>The stable timestamp must not advance above N. Both the stable timestamp and the timestamp of the last completed shared checkpoint must equal N at the step-down reconfiguration.</li>
-<li>All write transactions, including prepared transactions, must finish before calling <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> to switch the node to follower. Reset or close cursors used for writes before the call, and keep writes stopped until it returns. Resolving a former leader's outstanding prepared write after demotion is not supported.</li>
+<li>All write transactions must finish before calling <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> to switch the node to follower, except prepared transactions, which may stay open across the step-down as described in <a class="el" href="disagg_role_management.html#disagg_role_management_prepared">Prepared transactions open at step-down</a>. Reset or close cursors used for writes before the call, and keep writes stopped until it returns.</li>
 <li>Operations above N must be applied on the new leader, as described in <a class="el" href="disagg_role_management.html#disagg_role_management_handoff">Handing off shared writes</a>.</li>
 <li>When schema epochs are used, the requirements in <a class="el" href="disagg_role_management.html#disagg_role_management_schema">Schema operations during step-down</a> also apply.</li>
 </ul>
@@ -205,7 +205,7 @@ Usual flow</h3>
 <li><b>Set the step-down timestamp:</b> choose N newer than every allocated commit timestamp and call <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#ad082439541b1b95d6aae6c15026fe512" title="Set a global transaction timestamp.">WT_CONNECTION::set_timestamp</a>.</li>
 <li><b>Create the concluding checkpoint:</b> once every commit that belongs in the checkpoint has completed, advance <code>stable_timestamp</code> to N and call <a class="el" href="struct_w_t___s_e_s_s_i_o_n.html#a6550c9079198955c5071583941c85bbf" title="Write a transactionally consistent snapshot of a database or set of individual objects.">WT_SESSION::checkpoint</a>.</li>
 <li><b>Hand off the concluding checkpoint:</b> writes can continue while the next leader adopts it.</li>
-<li><b>Stop serving write operations:</b> stop new writes, finish all ongoing write transactions (commit or roll back any outstanding prepared transactions), and reset or close cursors used for writes. Writes must remain stopped during the step-down reconfiguration.</li>
+<li><b>Stop serving write operations:</b> stop new writes, finish all ongoing write transactions other than prepared transactions left open across the step-down, and reset or close cursors used for writes. Writes must remain stopped during the step-down reconfiguration.</li>
 <li><b>Reconfigure:</b> call <a class="el" href="struct_w_t___c_o_n_n_e_c_t_i_o_n.html#a579141678af06217b22869cbc604c6d4" title="Reconfigure a connection handle.">WT_CONNECTION::reconfigure</a> with <code>disaggregated=(role=follower)</code> to switch WiredTiger to follower operations.</li>
 <li>Resume follower operations after reconfiguration completes.</li>
 </ol>
@@ -217,6 +217,19 @@ Rollbacks during step-down</h3>
 <li>A transaction without a read timestamp whose snapshot spans the step-down reconfiguration receives WT_ROLLBACK. Transactions with a read timestamp continue across the reconfiguration, and positioned read cursors remain usable.</li>
 </ul>
 <p>See <a class="el" href="error_handling.html">Error handling</a> for rollback handling.</p>
+<h2><a class="anchor" id="disagg_role_management_prepared"></a>
+Prepared transactions open at step-down</h2>
+<p>A prepared transaction may still be open when the node steps down, with either blocking or asynchronous step-down. The step-down reconfiguration keeps its updates locally, so the transaction stays prepared on the follower:</p>
+<ul>
+<li>Until the transaction is resolved, a read of one of its keys at or after the prepare timestamp returns WT_PREPARE_CONFLICT and a write to one of its keys returns WT_ROLLBACK. This includes readers whose transaction began before the step-down reconfiguration.</li>
+<li>The owning session commits or rolls back the transaction after the reconfiguration as usual. The resolution is retained locally and must be applied on the new leader, as described in <a class="el" href="disagg_role_management.html#disagg_role_management_handoff">Handing off shared writes</a>.</li>
+<li>The transaction may stay prepared while this node steps up again, and across a later step-down. Its keys keep returning these errors in either role until it is resolved.</li>
+</ul>
+<p>The application must meet the following requirements:</p>
+<ul>
+<li>The owning session must not commit, roll back, or close during a step-down or step-up reconfiguration.</li>
+<li>The transaction must have modified only row-store layered tables, and must not include a truncate.</li>
+</ul>
 <h2><a class="anchor" id="disagg_role_management_schema"></a>
 Schema operations during step-down</h2>
 <p>Data timestamps and <b>schema epochs</b> describe different boundaries: one selects record versions, while the other selects schema operations included in shared metadata. Creating or dropping a table locally does not publish the change to other nodes. The application replicates schema operations, and shared checkpoints contain the corresponding metadata. With schema epochs, <a class="el" href="struct_w_t___s_e_s_s_i_o_n.html#aa8cbb9ef00da3aa224206dc9a64b5656" title="Publish a table.">WT_SESSION::publish</a> assigns epochs to pending schema operations for a table; checkpointing includes published operations through the stable schema epoch.</p>

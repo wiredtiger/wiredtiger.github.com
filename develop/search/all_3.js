@@ -17,5 +17,6 @@ var searchData=
   ['dump_20formats_76',['Dump Formats',['../dump_formats.html',1,'command_line']]],
   ['durability_20overview_77',['Durability overview',['../durability_overview.html',1,'programming']]],
   ['database_20home_20directory_78',['Database Home Directory',['../home.html',1,'admin']]],
-  ['database_20read_2donly_20mode_79',['Database read-only mode',['../readonly.html',1,'programming']]]
+  ['direct_20access_20to_20internal_20files_79',['Direct access to internal files',['../internal_table_access.html',1,'programming']]],
+  ['database_20read_2donly_20mode_80',['Database read-only mode',['../readonly.html',1,'programming']]]
 ];
