@@ -154,10 +154,14 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:gac887ebad5efd5362eb79706fbce6bbbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">WT_CONNECTION::set_context_uint types.  <a href="group__wt.html#gac887ebad5efd5362eb79706fbce6bbbd">More...</a><br /></td></tr>
 <tr class="separator:gac887ebad5efd5362eb79706fbce6bbbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga418f8fac44f030fb265f1a6a118bd254"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga418f8fac44f030fb265f1a6a118bd254">WT_EVENT_TYPE</a> { <a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254af41b2383baccffd1bcb42da6c39fd0d2">WT_EVENT_COMPACT_CHECK</a>, 
+<tr class="memitem:ga418f8fac44f030fb265f1a6a118bd254"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga418f8fac44f030fb265f1a6a118bd254">WT_EVENT_TYPE</a> { <br />
+&#160;&#160;<a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254af41b2383baccffd1bcb42da6c39fd0d2">WT_EVENT_COMPACT_CHECK</a>, 
 <a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254abae25fac53b09d7896f42f8be5f91b94">WT_EVENT_CONN_CLOSE</a>, 
 <a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254aad1390dabd56140107505c4b5509c889">WT_EVENT_CONN_READY</a>, 
-<a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254a6707ac6081513bf883131058492c677e">WT_EVENT_EVICTION</a>
+<a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254a6707ac6081513bf883131058492c677e">WT_EVENT_EVICTION</a>, 
+<br />
+&#160;&#160;<a class="el" href="group__wt.html#gga418f8fac44f030fb265f1a6a118bd254adf14ccafef591a9eb5b47a55df8fc748">WT_EVENT_INTERRUPT_EVICTION</a>
+<br />
  }</td></tr>
 <tr class="memdesc:ga418f8fac44f030fb265f1a6a118bd254"><td class="mdescLeft">&#160;</td><td class="mdescRight">WT_EVENT_HANDLER::special event types.  <a href="group__wt.html#ga418f8fac44f030fb265f1a6a118bd254">More...</a><br /></td></tr>
 <tr class="separator:ga418f8fac44f030fb265f1a6a118bd254"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -765,10 +769,14 @@ Connection statistics</h2></td></tr>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga81aea778e07cf51cc41bb71782a8d2b6">WT_STAT_CONN_EVICTION_APP_BOUNDED_WAIT_EXCEEDED</a></td></tr>
 <tr class="memdesc:ga81aea778e07cf51cc41bb71782a8d2b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: application eviction assists stopped when the bounded wait was exhausted <br /></td></tr>
 <tr class="separator:ga81aea778e07cf51cc41bb71782a8d2b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga37ee83bb6e22241433bbb89355e6b5a7"><td class="memItemLeft" align="right" valign="top"><a id="ga37ee83bb6e22241433bbb89355e6b5a7"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga37ee83bb6e22241433bbb89355e6b5a7">WT_STAT_CONN_EVICTION_INTERUPTED_BY_APP</a></td></tr>
-<tr class="memdesc:ga37ee83bb6e22241433bbb89355e6b5a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: application requested eviction interrupt <br /></td></tr>
-<tr class="separator:ga37ee83bb6e22241433bbb89355e6b5a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga587317ab6100a5c69f0c63e5cb965bf5"><td class="memItemLeft" align="right" valign="top"><a id="ga587317ab6100a5c69f0c63e5cb965bf5"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga587317ab6100a5c69f0c63e5cb965bf5">WT_STAT_CONN_EVICTION_INTERRUPTED_BY_APP</a></td></tr>
+<tr class="memdesc:ga587317ab6100a5c69f0c63e5cb965bf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: application requested eviction interrupt <br /></td></tr>
+<tr class="separator:ga587317ab6100a5c69f0c63e5cb965bf5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad4b0e45a8dab9c4ce50a31d17c6e69df"><td class="memItemLeft" align="right" valign="top"><a id="gad4b0e45a8dab9c4ce50a31d17c6e69df"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gad4b0e45a8dab9c4ce50a31d17c6e69df">WT_STAT_CONN_EVICTION_PAGE_LOCKED_INTERRUPTED</a></td></tr>
+<tr class="memdesc:gad4b0e45a8dab9c4ce50a31d17c6e69df"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: application requested page acquisition interruption <br /></td></tr>
+<tr class="separator:gad4b0e45a8dab9c4ce50a31d17c6e69df"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gaf72ba1fb56458f51d8140ab7d8f41233"><td class="memItemLeft" align="right" valign="top"><a id="gaf72ba1fb56458f51d8140ab7d8f41233"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gaf72ba1fb56458f51d8140ab7d8f41233">WT_STAT_CONN_EVICTION_APP_TIME</a></td></tr>
 <tr class="memdesc:gaf72ba1fb56458f51d8140ab7d8f41233"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: application thread time evicting (usecs) <br /></td></tr>
@@ -969,6 +977,10 @@ Connection statistics</h2></td></tr>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga598959aaa00dae306571f96fca6d1c5e">WT_STAT_CONN_EVICTION_SERVER_PUSH_PAGES_FAILED_WHEN_FLAGING</a></td></tr>
 <tr class="memdesc:ga598959aaa00dae306571f96fca6d1c5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: eviction server push pages to queue failed because of racing with setting flag <br /></td></tr>
 <tr class="separator:ga598959aaa00dae306571f96fca6d1c5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga18467b4470dfaad12abf8784d8dfc6c3"><td class="memItemLeft" align="right" valign="top"><a id="ga18467b4470dfaad12abf8784d8dfc6c3"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga18467b4470dfaad12abf8784d8dfc6c3">WT_STAT_CONN_EVICTION_SERVER_PAGES_QUEUED_AHEAD_OF_CHECKPOINT</a></td></tr>
+<tr class="memdesc:ga18467b4470dfaad12abf8784d8dfc6c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: eviction server queued pages with updates above the checkpoint timestamp for the running checkpoint to adopt <br /></td></tr>
+<tr class="separator:ga18467b4470dfaad12abf8784d8dfc6c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gad29a38a1655662f30501b9c2842fa2aa"><td class="memItemLeft" align="right" valign="top"><a id="gad29a38a1655662f30501b9c2842fa2aa"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gad29a38a1655662f30501b9c2842fa2aa">WT_STAT_CONN_EVICTION_SERVER_REFILL_END_LAP_COMPLETE</a></td></tr>
 <tr class="memdesc:gad29a38a1655662f30501b9c2842fa2aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">cache: eviction server refills that ended after visiting every handle <br /></td></tr>
@@ -5009,6 +5021,18 @@ Connection statistics</h2></td></tr>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga2b6cd5ad8833b45d9f4588f0060fc7c6">WT_STAT_CONN_TXN_ROLLBACK_STEPDOWN</a></td></tr>
 <tr class="memdesc:ga2b6cd5ad8833b45d9f4588f0060fc7c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">transaction: write transactions rolled back for straddling the step- down timestamp setting boundary <br /></td></tr>
 <tr class="separator:ga2b6cd5ad8833b45d9f4588f0060fc7c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga63a7b9886d429f9215f4d2499e794169"><td class="memItemLeft" align="right" valign="top"><a id="ga63a7b9886d429f9215f4d2499e794169"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga63a7b9886d429f9215f4d2499e794169">WT_STAT_CONN_VERIFY_BLOCK_ADDRESSES</a></td></tr>
+<tr class="memdesc:ga63a7b9886d429f9215f4d2499e794169"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: block addresses verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga63a7b9886d429f9215f4d2499e794169"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga1b3de0d13c137228e71c2b5269bd6342"><td class="memItemLeft" align="right" valign="top"><a id="ga1b3de0d13c137228e71c2b5269bd6342"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga1b3de0d13c137228e71c2b5269bd6342">WT_STAT_CONN_VERIFY_BTREES</a></td></tr>
+<tr class="memdesc:ga1b3de0d13c137228e71c2b5269bd6342"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: btrees verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga1b3de0d13c137228e71c2b5269bd6342"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga36869598e248a5973b8ee118c83f85fa"><td class="memItemLeft" align="right" valign="top"><a id="ga36869598e248a5973b8ee118c83f85fa"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga36869598e248a5973b8ee118c83f85fa">WT_STAT_CONN_VERIFY_BYTES</a></td></tr>
+<tr class="memdesc:ga36869598e248a5973b8ee118c83f85fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: bytes verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga36869598e248a5973b8ee118c83f85fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga886445e02fbb0f88ab3c49843db99fd7"><td class="memItemLeft" align="right" valign="top"><a id="ga886445e02fbb0f88ab3c49843db99fd7"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga886445e02fbb0f88ab3c49843db99fd7">WT_STAT_CONN_VERIFY_DISAGG_BM_TIME</a></td></tr>
 <tr class="memdesc:ga886445e02fbb0f88ab3c49843db99fd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: disaggregated storage block manager time (usecs), OTel type: otel_counter <br /></td></tr>
@@ -5017,10 +5041,30 @@ Connection statistics</h2></td></tr>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gab84126ca72e17cd767f4fc1f6819bc02">WT_STAT_CONN_VERIFY_DSK_IMAGE_TIME</a></td></tr>
 <tr class="memdesc:gab84126ca72e17cd767f4fc1f6819bc02"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: disk image time (usecs), OTel type: otel_counter <br /></td></tr>
 <tr class="separator:gab84126ca72e17cd767f4fc1f6819bc02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa12a4c988c83fb57305f9bcbafe4af8a"><td class="memItemLeft" align="right" valign="top"><a id="gaa12a4c988c83fb57305f9bcbafe4af8a"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gaa12a4c988c83fb57305f9bcbafe4af8a">WT_STAT_CONN_VERIFY_DSK_IMAGES</a></td></tr>
+<tr class="memdesc:gaa12a4c988c83fb57305f9bcbafe4af8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: disk images verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:gaa12a4c988c83fb57305f9bcbafe4af8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaac9ad37a0654f9a027895a6b73721dbf"><td class="memItemLeft" align="right" valign="top"><a id="gaac9ad37a0654f9a027895a6b73721dbf"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#gaac9ad37a0654f9a027895a6b73721dbf">WT_STAT_CONN_VERIFY_HS_KEYS</a></td></tr>
+<tr class="memdesc:gaac9ad37a0654f9a027895a6b73721dbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: history store keys verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:gaac9ad37a0654f9a027895a6b73721dbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga51d087037e27b22fa3e097f780acb8ef"><td class="memItemLeft" align="right" valign="top"><a id="ga51d087037e27b22fa3e097f780acb8ef"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga51d087037e27b22fa3e097f780acb8ef">WT_STAT_CONN_VERIFY_HS_TIME</a></td></tr>
 <tr class="memdesc:ga51d087037e27b22fa3e097f780acb8ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: history store time (usecs), OTel type: otel_counter <br /></td></tr>
 <tr class="separator:ga51d087037e27b22fa3e097f780acb8ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga10beb72c8ccd197c8e480bc1b75378fb"><td class="memItemLeft" align="right" valign="top"><a id="ga10beb72c8ccd197c8e480bc1b75378fb"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga10beb72c8ccd197c8e480bc1b75378fb">WT_STAT_CONN_VERIFY_KEYS</a></td></tr>
+<tr class="memdesc:ga10beb72c8ccd197c8e480bc1b75378fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: keys verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga10beb72c8ccd197c8e480bc1b75378fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga92cb24c360fd80a2ebe9d2a6f90916a7"><td class="memItemLeft" align="right" valign="top"><a id="ga92cb24c360fd80a2ebe9d2a6f90916a7"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga92cb24c360fd80a2ebe9d2a6f90916a7">WT_STAT_CONN_VERIFY_OVERFLOW</a></td></tr>
+<tr class="memdesc:ga92cb24c360fd80a2ebe9d2a6f90916a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: overflow items verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga92cb24c360fd80a2ebe9d2a6f90916a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga848ea0ada3aae59f286e52dd6c846ac9"><td class="memItemLeft" align="right" valign="top"><a id="ga848ea0ada3aae59f286e52dd6c846ac9"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga848ea0ada3aae59f286e52dd6c846ac9">WT_STAT_CONN_VERIFY_PAGES</a></td></tr>
+<tr class="memdesc:ga848ea0ada3aae59f286e52dd6c846ac9"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: pages verified, OTel type: otel_counter <br /></td></tr>
+<tr class="separator:ga848ea0ada3aae59f286e52dd6c846ac9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga28073d0a4b82f724a7255d4d6bc29ac8"><td class="memItemLeft" align="right" valign="top"><a id="ga28073d0a4b82f724a7255d4d6bc29ac8"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__wt.html#ga28073d0a4b82f724a7255d4d6bc29ac8">WT_STAT_CONN_VERIFY_STATE</a></td></tr>
 <tr class="memdesc:ga28073d0a4b82f724a7255d4d6bc29ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">verify: progress state, OTel type: otel_gauge <br /></td></tr>
@@ -7785,6 +7829,9 @@ The number of bytes in the value to be replaced. <p>If the size is zero, no byte
 <tr><td class="fieldname"><a id="gga418f8fac44f030fb265f1a6a118bd254a6707ac6081513bf883131058492c677e"></a>WT_EVENT_EVICTION&#160;</td><td class="fielddoc"><p>The user session is about to be involved into eviction. </p>
 <p>Non-zero return code stops eviction loop. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga418f8fac44f030fb265f1a6a118bd254adf14ccafef591a9eb5b47a55df8fc748"></a>WT_EVENT_INTERRUPT_EVICTION&#160;</td><td class="fielddoc"><p>Check whether a user operation should abort at an eviction checkpoint, such as a page wait or application assistance. </p>
+<p>A non-zero return code aborts the operation with WT_ROLLBACK. </p>
+</td></tr>
 </table>
 
 </div>
@@ -9347,20 +9394,20 @@ Packing Examples</h1>
 <div class="ttc" id="agroup__wt_html_gae8bf720ddb4a7a7390b70424594c40fd"><div class="ttname"><a href="group__wt.html#gae8bf720ddb4a7a7390b70424594c40fd">wiredtiger_strerror</a></div><div class="ttdeci">const char * wiredtiger_strerror(int error)</div><div class="ttdoc">Return information about a WiredTiger error as a string (see WT_SESSION::strerror for a thread-safe A...</div></div>
 <div class="ttc" id="agroup__wt_html_gacb2cb3b5e55a85a481a3175f37de3a29"><div class="ttname"><a href="group__wt.html#gacb2cb3b5e55a85a481a3175f37de3a29">wiredtiger_calc_modify</a></div><div class="ttdeci">int wiredtiger_calc_modify(WT_SESSION *session, const WT_ITEM *oldv, const WT_ITEM *newv, size_t maxdiff, WT_MODIFY *entries, int *nentriesp)</div><div class="ttdoc">Calculate a set of WT_MODIFY operations to represent an update.</div></div>
 <div class="ttc" id="agroup__wt_html_abd8b1299dfb5c54dc049fa42a4680b55"><div class="ttname"><a href="group__wt.html#abd8b1299dfb5c54dc049fa42a4680b55">WT_ITEM::size</a></div><div class="ttdeci">size_t size</div><div class="ttdoc">The number of bytes in the data item.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:124</div></div>
-<div class="ttc" id="agroup__wt_html_ga205f45ca53fdac610f8a9c59c84b5e12"><div class="ttname"><a href="group__wt.html#ga205f45ca53fdac610f8a9c59c84b5e12">wiredtiger_crc32c_func</a></div><div class="ttdeci">uint32_t(*)(const void *, size_t) wiredtiger_crc32c_func(void)</div><div class="ttdoc">Return a pointer to a function that calculates a CRC32C checksum.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4266</div></div>
+<div class="ttc" id="agroup__wt_html_ga205f45ca53fdac610f8a9c59c84b5e12"><div class="ttname"><a href="group__wt.html#ga205f45ca53fdac610f8a9c59c84b5e12">wiredtiger_crc32c_func</a></div><div class="ttdeci">uint32_t(*)(const void *, size_t) wiredtiger_crc32c_func(void)</div><div class="ttdoc">Return a pointer to a function that calculates a CRC32C checksum.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4270</div></div>
 <div class="ttc" id="astruct_w_t___c_o_n_f_i_g___p_a_r_s_e_r_html_a44eea5e27a4da10006ab444ee7cf00f3"><div class="ttname"><a href="struct_w_t___c_o_n_f_i_g___p_a_r_s_e_r.html#a44eea5e27a4da10006ab444ee7cf00f3">WT_CONFIG_PARSER::close</a></div><div class="ttdeci">int close(WT_CONFIG_PARSER *config_parser)</div><div class="ttdoc">Close the configuration scanner releasing any resources.</div></div>
 <div class="ttc" id="agroup__wt_html_ga7cdc8c688f2c15303188ed6999dcc1b4"><div class="ttname"><a href="group__wt.html#ga7cdc8c688f2c15303188ed6999dcc1b4">wiredtiger_struct_unpack</a></div><div class="ttdeci">int wiredtiger_struct_unpack(WT_SESSION *session, const void *buffer, size_t len, const char *format,...)</div><div class="ttdoc">Unpack a structure from a buffer.</div></div>
 <div class="ttc" id="agroup__wt_html_struct_w_t___m_o_d_i_f_y"><div class="ttname"><a href="group__wt.html#struct_w_t___m_o_d_i_f_y">WT_MODIFY</a></div><div class="ttdoc">A set of modifications for a value, including a pointer to new data and a length, plus a target offse...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:148</div></div>
 <div class="ttc" id="agroup__wt_html_ga1b29826f4b418891d67e86850f7cbcf4"><div class="ttname"><a href="group__wt.html#ga1b29826f4b418891d67e86850f7cbcf4">wiredtiger_version</a></div><div class="ttdeci">const char * wiredtiger_version(int *majorp, int *minorp, int *patchp)</div><div class="ttdoc">Get version information.</div></div>
 <div class="ttc" id="agroup__wt_html_struct_w_t___i_t_e_m"><div class="ttname"><a href="group__wt.html#struct_w_t___i_t_e_m">WT_ITEM</a></div><div class="ttdoc">A raw item of data to be managed, including a pointer to the data and a length.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:107</div></div>
-<div class="ttc" id="astruct_w_t___c_o_n_f_i_g___p_a_r_s_e_r_html"><div class="ttname"><a href="struct_w_t___c_o_n_f_i_g___p_a_r_s_e_r.html">WT_CONFIG_PARSER</a></div><div class="ttdoc">A handle that can be used to search and traverse configuration strings compatible with the WiredTiger...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4206</div></div>
-<div class="ttc" id="agroup__wt_html_ga483078a911ef0dac0d42e71db4e9c054"><div class="ttname"><a href="group__wt.html#ga483078a911ef0dac0d42e71db4e9c054">wiredtiger_crc32c_with_seed_func</a></div><div class="ttdeci">uint32_t(*)(uint32_t seed, const void *, size_t) wiredtiger_crc32c_with_seed_func(void)</div><div class="ttdoc">Return a pointer to a function that calculates a CRC32C checksum given a starting CRC seed.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4284</div></div>
+<div class="ttc" id="astruct_w_t___c_o_n_f_i_g___p_a_r_s_e_r_html"><div class="ttname"><a href="struct_w_t___c_o_n_f_i_g___p_a_r_s_e_r.html">WT_CONFIG_PARSER</a></div><div class="ttdoc">A handle that can be used to search and traverse configuration strings compatible with the WiredTiger...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4210</div></div>
+<div class="ttc" id="agroup__wt_html_ga483078a911ef0dac0d42e71db4e9c054"><div class="ttname"><a href="group__wt.html#ga483078a911ef0dac0d42e71db4e9c054">wiredtiger_crc32c_with_seed_func</a></div><div class="ttdeci">uint32_t(*)(uint32_t seed, const void *, size_t) wiredtiger_crc32c_with_seed_func(void)</div><div class="ttdoc">Return a pointer to a function that calculates a CRC32C checksum given a starting CRC seed.</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4288</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_abbba24fe607fee519c4c9c4669cd4455"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#abbba24fe607fee519c4c9c4669cd4455">WT_CURSOR::remove</a></div><div class="ttdeci">int remove(WT_CURSOR *cursor)</div><div class="ttdoc">Remove a record.</div></div>
 <div class="ttc" id="agroup__wt_html_ga512297da65ccc30ac91bf6adf95f043f"><div class="ttname"><a href="group__wt.html#ga512297da65ccc30ac91bf6adf95f043f">wiredtiger_config_parser_open</a></div><div class="ttdeci">int wiredtiger_config_parser_open(WT_SESSION *session, const char *config, size_t len, WT_CONFIG_PARSER **config_parserp)</div><div class="ttdoc">Create a handle that can be used to parse or create configuration strings compatible with the WiredTi...</div></div>
 <div class="ttc" id="agroup__wt_html_gacbe8d118f978f5bfc8ccb4c77c9e8813"><div class="ttname"><a href="group__wt.html#gacbe8d118f978f5bfc8ccb4c77c9e8813">wiredtiger_open</a></div><div class="ttdeci">int wiredtiger_open(const char *home, WT_EVENT_HANDLER *event_handler, const char *config, WT_CONNECTION **connectionp)</div><div class="ttdoc">Open a connection to a database.</div></div>
 <div class="ttc" id="astruct_w_t___c_u_r_s_o_r_html_ad1088d719df40babc1f57d086691ebdc"><div class="ttname"><a href="struct_w_t___c_u_r_s_o_r.html#ad1088d719df40babc1f57d086691ebdc">WT_CURSOR::set_key</a></div><div class="ttdeci">void set_key(WT_CURSOR *cursor,...)</div><div class="ttdoc">Set the key for the next operation.</div></div>
 <div class="ttc" id="agroup__wt_html_ga156e7993d370495e1e52c29b2bb6b7d4"><div class="ttname"><a href="group__wt.html#ga156e7993d370495e1e52c29b2bb6b7d4">wiredtiger_struct_size</a></div><div class="ttdeci">int wiredtiger_struct_size(WT_SESSION *session, size_t *lenp, const char *format,...)</div><div class="ttdoc">Calculate the size required to pack a structure.</div></div>
-<div class="ttc" id="astruct_w_t___c_o_n_f_i_g___i_t_e_m_html"><div class="ttname"><a href="struct_w_t___c_o_n_f_i_g___i_t_e_m.html">WT_CONFIG_ITEM</a></div><div class="ttdoc">The configuration information returned by the WiredTiger configuration parsing functions in the WT_EX...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4074</div></div>
+<div class="ttc" id="astruct_w_t___c_o_n_f_i_g___i_t_e_m_html"><div class="ttname"><a href="struct_w_t___c_o_n_f_i_g___i_t_e_m.html">WT_CONFIG_ITEM</a></div><div class="ttdoc">The configuration information returned by the WiredTiger configuration parsing functions in the WT_EX...</div><div class="ttdef"><b>Definition:</b> wiredtiger.h.in:4078</div></div>
 <div class="ttc" id="agroup__wt_html_gab3d8a22e243360ece67baf33926d80fa"><div class="ttname"><a href="group__wt.html#gab3d8a22e243360ece67baf33926d80fa">wiredtiger_struct_pack</a></div><div class="ttdeci">int wiredtiger_struct_pack(WT_SESSION *session, void *buffer, size_t len, const char *format,...)</div><div class="ttdoc">Pack a structure into a buffer.</div></div>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
