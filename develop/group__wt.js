@@ -228,6 +228,8 @@ var group__wt =
     [ "WT_STAT_CONN_BLOCK_BYTE_WRITE_SAVED_DELTA_INTL", "group__wt.html#ga2182ad1794538ac06cb643a371c2a4f3", null ],
     [ "WT_STAT_CONN_BLOCK_BYTE_WRITE_SAVED_DELTA_LEAF", "group__wt.html#ga156f7d1ba3343272e19a326d607896b9", null ],
     [ "WT_STAT_CONN_BLOCK_BYTE_WRITE_SYSCALL", "group__wt.html#ga61ed0ca4239384f53576c87d4879aab3", null ],
+    [ "WT_STAT_CONN_BLOCK_FIRST_SRCH_BUCKETS", "group__wt.html#ga5b6fefc6e862c3be90ba8c435269a331", null ],
+    [ "WT_STAT_CONN_BLOCK_FIRST_SRCH_SEARCHES", "group__wt.html#ga399f11eeceab40c523b3555295d71316", null ],
     [ "WT_STAT_CONN_BLOCK_FIRST_SRCH_WALK_TIME", "group__wt.html#ga4586970530f9ebd44df04c8874902151", null ],
     [ "WT_STAT_CONN_BLOCK_MAP_READ", "group__wt.html#gade470cf41e9e9e8d086178ed154033e8", null ],
     [ "WT_STAT_CONN_BLOCK_PRELOAD", "group__wt.html#ga8ecf265dba023ad13a6cdf3e02fa9d50", null ],

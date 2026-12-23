@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['usage_20patterns_2508',['Usage Patterns',['../arch-usage-patterns.html',1,'arch-toc-int-wt-dev']]],
-  ['using_20transaction_20prepare_20with_20timestamps_2509',['Using transaction prepare with timestamps',['../timestamp_prepare.html',1,'programming']]],
-  ['upgrading_20and_20downgrading_20databases_2510',['Upgrading and downgrading databases',['../upgrade.html',1,'programming']]],
-  ['upgrading_20wiredtiger_20applications_2511',['Upgrading WiredTiger applications',['../upgrading.html',1,'index']]]
+  ['usage_20patterns_2510',['Usage Patterns',['../arch-usage-patterns.html',1,'arch-toc-int-wt-dev']]],
+  ['using_20transaction_20prepare_20with_20timestamps_2511',['Using transaction prepare with timestamps',['../timestamp_prepare.html',1,'programming']]],
+  ['upgrading_20and_20downgrading_20databases_2512',['Upgrading and downgrading databases',['../upgrade.html',1,'programming']]],
+  ['upgrading_20wiredtiger_20applications_2513',['Upgrading WiredTiger applications',['../upgrading.html',1,'index']]]
 ];
