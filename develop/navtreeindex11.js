@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"timestamp_global_api.html#timestamp_global_query_api_recovery":[0,4,11,1,6],
 "timestamp_global_api.html#timestamp_global_query_api_stable_schema_epoch":[0,4,11,1,7],
 "timestamp_global_api.html#timestamp_global_query_api_stable_timestamp":[0,4,11,1,8],
 "timestamp_global_api.html#timestamp_global_querying_timestamps":[0,4,11,1],

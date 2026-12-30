@@ -676,13 +676,13 @@ var group__wt =
     [ "WT_STAT_CONN_DISAGG_STEP_UP_TIME", "group__wt.html#ga608e9160e2495de8898a56486a7cfa98", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_APP_THREAD_PUT_TIME", "group__wt.html#ga3cb1ba775da57d59dc47bcffe900fb88", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_APP_THREAD_PUTS", "group__wt.html#ga9bfe8164db83c4d1af932d0deb80263b", null ],
-    [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_COLD_NOT_CACHED", "group__wt.html#ga2895545d90df2b6fd77b73d5305b73c1", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_PUT_FAILURES", "group__wt.html#ga77d3691d8f9b3601b823bb120cdfa2ae", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_PUT_TIME", "group__wt.html#ga6b32e704323177523197400958b94c02", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_PUT_TIME_MAX", "group__wt.html#ga8c38fe8055a26cf3ce287e6f44f8ab5e", null ],
     [ "WT_STAT_CONN_DISAGG_VICTIM_CACHE_PUTS", "group__wt.html#gad7723ca05fb8656fc4f43ff791197405", null ],
     [ "WT_STAT_CONN_EVICTION_ACTIVE_WORKERS", "group__wt.html#ga49140d60c4139ede893017c5d24b2f35", null ],
     [ "WT_STAT_CONN_EVICTION_AGGRESSIVE_SET", "group__wt.html#ga9f04303ca7d51852247da189fefc065a", null ],
+    [ "WT_STAT_CONN_EVICTION_APP_ASSIST_INTERRUPTED", "group__wt.html#ga0c23db8350d1caa90eaa19f44071dea9", null ],
     [ "WT_STAT_CONN_EVICTION_APP_ATTEMPT", "group__wt.html#gac7e6e1f48d2671d00aa875cb1094eec1", null ],
     [ "WT_STAT_CONN_EVICTION_APP_BOUNDED_WAIT_EXCEEDED", "group__wt.html#ga81aea778e07cf51cc41bb71782a8d2b6", null ],
     [ "WT_STAT_CONN_EVICTION_APP_DIRTY_ATTEMPT", "group__wt.html#gaf5082bc4ca625c0cb2161817a12867c0", null ],
@@ -1837,6 +1837,7 @@ var group__wt =
       [ "WT_EVENT_EVICTION", "group__wt.html#gga418f8fac44f030fb265f1a6a118bd254a6707ac6081513bf883131058492c677e", null ],
       [ "WT_EVENT_INTERRUPT_EVICTION", "group__wt.html#gga418f8fac44f030fb265f1a6a118bd254adf14ccafef591a9eb5b47a55df8fc748", null ]
     ] ],
+    [ "WT_EVICTION_INTERRUPT_SOURCE", "group__wt.html#gaf1348d0e986f55ab15b36709300abfcf", null ],
     [ "WT_TS_TXN_TYPE", "group__wt.html#ga3307ac01d47089125814f62e90b6ef6e", [
       [ "WT_TS_TXN_TYPE_COMMIT", "group__wt.html#gga3307ac01d47089125814f62e90b6ef6ea20ed2533cb281af4aa546fd73303e3c5", null ],
       [ "WT_TS_TXN_TYPE_DURABLE", "group__wt.html#gga3307ac01d47089125814f62e90b6ef6eac1ec24bb531fbc8ea75e4ab9786cb06f", null ],

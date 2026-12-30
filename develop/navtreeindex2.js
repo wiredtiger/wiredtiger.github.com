@@ -247,7 +247,7 @@ var NAVTREEINDEX2 =
 "group__wt.html#ga0bc8148b1ab644c408806b471806d215":[1,0,296],
 "group__wt.html#ga0bf3d4c1f6c3e6c61ce1aa35ac8cce43":[1,0,544],
 "group__wt.html#ga0c0db2705b5e7d476c11f9d9628b701d":[1,0,1554],
+"group__wt.html#ga0c23db8350d1caa90eaa19f44071dea9":[1,0,575],
 "group__wt.html#ga0c489bd143175b00d3cefffc79e0cd79":[1,0,465],
-"group__wt.html#ga0c910f81a47f36022d69d977c0f42bb0":[1,0,602],
-"group__wt.html#ga0c9c07d97fa63d00491367d567ff244c":[1,0,833]
+"group__wt.html#ga0c910f81a47f36022d69d977c0f42bb0":[1,0,602]
 };

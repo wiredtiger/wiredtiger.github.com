@@ -44,15 +44,15 @@ var NAVTREEINDEX =
 "admin.html",
 "arch-prefetch.html#prefetch_api_session",
 "config_strings.html#config_json",
-"group__wt.html#ga0cfd63e17695a7e2f8476e21ab7b8830",
+"group__wt.html#ga0c9c07d97fa63d00491367d567ff244c",
 "group__wt.html#ga3092bed5a03040dbda2212169e5e48c2",
 "group__wt.html#ga587ab0a1549a81ba001b77163d1d0fa5",
 "group__wt.html#ga7c580235bc0999d832c70283bea119d9",
 "group__wt.html#ga9f410e8f80b6458de397d3f9dea45287",
 "group__wt.html#gac58101476ffd82b2d6b5e1a83a5a3009",
 "group__wt.html#gae8981bcbdb5925983a5bf87c7b7c731c",
-"overview.html",
-"timestamp_global_api.html#timestamp_global_query_api_stable_schema_epoch"
+"operation_tracking.html",
+"timestamp_global_api.html#timestamp_global_query_api_recovery"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
